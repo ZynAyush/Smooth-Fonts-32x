@@ -23,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      MODRINTH_PROJECT_ID: "1tFrosnS"
-      MODRINTH_PROJECT_NAME: "No Fog (ZeroXFog)"
+      MODRINTH_PROJECT_ID: "GGiuxECJ"
+      MODRINTH_PROJECT_NAME: "Smooth Fonts 32x"
       VT_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
     steps:
       - name: Install verification tools
