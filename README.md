@@ -1,5 +1,12 @@
 # Smooth Fonts 32x
 
+<p align="center">
+  <a href="https://modrinth.com/resourcepack/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <a href="https://modrinth.com/resourcepack/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/game-versions/smooth-fonts-32x?label=Minecraft&color=green" alt="Supported Minecraft versions"></a>
+  <a href="https://github.com/ZynAyush/Smooth-Fonts-32x/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-red" alt="All Rights Reserved"></a>
+</p>
+
+
 A Minecraft Java resource pack that replaces the default font with a clean, smooth 32x style while keeping a familiar vanilla appearance. It improves UI text clarity across menus and chat.
 
 ## Repository layout
