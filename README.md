@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/resourcepack/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <a href="https://modrinth.com/project/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
   <img src="https://img.shields.io/badge/type-Resource%20pack-8A9A5B" alt="Resource pack">
   <img src="https://img.shields.io/badge/release-1.2-blue" alt="Release 1.2">
   <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/resourcepack/smooth-fonts-32x"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://modrinth.com/project/smooth-fonts-32x"><strong>Download on Modrinth</strong></a> ·
   <a href="https://zynayush.github.io/docs/smooth-fonts-32x/">Project guide</a> ·
   <a href="docs/RELEASE_PROVENANCE.md">Release provenance</a>
 </p>
@@ -26,7 +26,7 @@ Smooth Fonts 32x replaces Minecraft's default font assets with a smooth 32x styl
 
 ## Installation
 
-1. Download the ZIP from [Modrinth](https://modrinth.com/resourcepack/smooth-fonts-32x).
+1. Download the ZIP from [Modrinth](https://modrinth.com/project/smooth-fonts-32x).
 2. Open Minecraft's Resource Packs menu.
 3. Select **Open Pack Folder**.
 4. Move the downloaded ZIP into the resource-pack folder.
