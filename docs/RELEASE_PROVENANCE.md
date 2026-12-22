@@ -1,6 +1,6 @@
 # Modrinth release provenance
 
-- Project: [Smooth Fonts 32x](https://modrinth.com/resourcepack/smooth-fonts-32x) (`GGiuxECJ`)
+- Project: [Smooth Fonts 32x](https://modrinth.com/project/smooth-fonts-32x) (`GGiuxECJ`)
 - Latest listed release: **1.2** (`wDKy9H21`)
 - Published: 2026-10-10
 - Minecraft Java versions: 1.20–1.21.x, snapshots, 26.1–26.3 (see Modrinth for the complete list)
