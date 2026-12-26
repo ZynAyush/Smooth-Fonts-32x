@@ -9,7 +9,7 @@
   <a href="https://modrinth.com/project/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
   <img src="https://img.shields.io/badge/type-Resource%20pack-8A9A5B" alt="Resource pack">
   <img src="https://img.shields.io/badge/release-1.2-blue" alt="Release 1.2">
-  <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
+  <img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT License">
 </p>
 
 <p align="center">
@@ -42,4 +42,4 @@ Smooth Fonts 32x replaces Minecraft's default font assets with a smooth 32x styl
 
 ## License
 
-**ARR — All Rights Reserved.**
+**MIT License.** Copyright (c) 2026 ZynAyush. See [LICENSE](LICENSE) for the full license text.
